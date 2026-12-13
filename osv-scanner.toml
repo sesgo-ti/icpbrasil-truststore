@@ -19,3 +19,8 @@ reason = "Spring MVC 6.2.19 (última 6.2.x aberta, sem correção): exige Server
 id = "GHSA-pc63-qcmh-9cmg"
 ignoreUntil = 2026-12-31
 reason = "Spring MVC 6.2.19 (última 6.2.x aberta, sem correção): exige XsltView, que o serviço REST não usa (só JSON). Correção definitiva: Spring Framework 7.0.9 (Spring Boot 4). Responsável: @nogueiralegacy"
+
+[[IgnoredVulns]]
+id = "GHSA-549f-4rpc-3rw9"
+ignoreUntil = 2026-12-31
+reason = "Spring Web 6.2.19 (última 6.2.x aberta, sem correção): exige renderizar erros de campo de um Errors com escape HTML, que o serviço REST não faz (só JSON, sem views nem BindingResult). Correção definitiva: Spring Framework 7.0.9 (Spring Boot 4). Responsável: @nogueiralegacy"
